@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Free online chord identifier by sound for guitar, piano, and keyboard. Play a chord near your mic to identify its name, notes, and diagrams instantly.">
+    <meta name="keywords"
+        content="chord identifier, chord identifier from audio, chord identifier by sound, what chord am I playing, chord detector, identify chord by sound, chord recognition, guitar chord identifier, piano chord identifier, chord finder by sound, chord namer, free chord identifier online, identify chords from song">
+    <meta name="author" content="Swaram">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://ecoliving-tips.github.io/chord-identifier.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Free Online Chord Identifier by Sound | Swaram">
+    <meta property="og:description"
+        content="Play a guitar, piano, or keyboard chord near your mic and identify its name and notes instantly in your browser.">
+    <meta property="og:url" content="https://ecoliving-tips.github.io/chord-identifier.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Swaram">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:locale:alternate" content="ml_IN">
+    <meta property="og:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Free Online Chord Identifier by Sound | Swaram">
+    <meta name="twitter:description"
+        content="Identify guitar, piano, and keyboard chords by sound from your mic in real time.">
+    <meta name="twitter:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+
+    <title>Free Online Chord Identifier by Sound | Swaram</title>
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+    </noscript>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHLRN8B07Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZHLRN8B07Z');
+    </script>
+
+    <meta name="google-adsense-account" content="ca-pub-7438590583270235">
+    <script src="/js/adsense-loader.js" defer></script>
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Swaram Chord Identifier",
+        "description": "Free chord identifier by sound and from audio. Play any chord near your mic and instantly see the chord name, notes, and diagrams.",
+        "url": "https://ecoliving-tips.github.io/chord-identifier.html",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Web",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Swaram",
+            "url": "https://ecoliving-tips.github.io/"
+        }
+    }
+    </script>
+
+    <!-- FAQ structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How does the chord identifier work?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Play a chord on your guitar, piano, or ukulele near your device's microphone. The tool listens in real-time, detects the pitch frequencies using FFT analysis, identifies the notes being played, and matches them to known chord patterns to show you the chord name and diagrams."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What instruments does it work with?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "The chord identifier works with any pitched instrument — guitar, piano, ukulele, keyboard, mandolin, banjo, and more. It works best with a single instrument playing a clear chord in a quiet environment."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is it free to use?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, completely free with no signup required. The chord detection runs entirely in your browser — no audio is uploaded or stored anywhere."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Does it record my audio?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. All audio processing happens locally in your browser using the Web Audio API. No audio data is sent to any server. Your privacy is fully protected."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- BreadcrumbList structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://ecoliving-tips.github.io/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Chord Identifier",
+                "item": "https://ecoliving-tips.github.io/chord-identifier.html"
+            }
+        ]
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- SYNC: header from templates/partials/header.html -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="header-content">
+                    <div class="header-brand"><a href="/" class="site-brand" style="color:inherit;text-decoration:none;">Swaram</a></div>
+                    <p class="tagline">Find Chords for Any Song &mdash; Free AI Chord Finder</p>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+            <nav class="mobile-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/chord-finder.html">Chord Finder</a></li>
+                    <li><a href="/vocal-remover.html">Vocal Remover</a></li>
+                    <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                    <li><a href="/chord-progressions.html">Progressions</a></li>
+                    <li><a href="/songs.html">Song Library</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="offline-banner" class="offline-banner" style="display:none;">
+            You are offline. Showing cached content.
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Hero -->
+        <section class="generate-header">
+            <div class="container">
+                <h1>What Chord Am I Playing?</h1>
+                <p>Play a chord on your guitar or piano — we'll identify it instantly.</p>
+                <p>Want full-song analysis instead of single-chord detection? Use our <a href="/chord-finder.html" title="Chord finder and chord analyzer from audio">chord finder and chord analyzer</a>, or explore the <a href="/songs.html" title="Song chord finder library">song chord finder library</a>.</p>
+            </div>
+        </section>
+
+        <!-- Identifier Tool -->
+        <section class="identifier-section">
+            <div class="container">
+                <div class="identifier-card">
+                    <!-- Mic button -->
+                    <div class="identifier-mic-area">
+                        <button type="button" class="identifier-mic-btn" id="mic-btn" aria-label="Start listening">
+                            <svg class="mic-icon" id="mic-icon-off" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                                <line x1="12" y1="19" x2="12" y2="23"/>
+                                <line x1="8" y1="23" x2="16" y2="23"/>
+                            </svg>
+                            <svg class="mic-icon mic-icon-active" id="mic-icon-on" width="48" height="48" viewBox="0 0 24 24" fill="currentColor" stroke="none" style="display:none;">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="12" y1="19" x2="12" y2="23" stroke="currentColor" stroke-width="1.5"/>
+                                <line x1="8" y1="23" x2="16" y2="23" stroke="currentColor" stroke-width="1.5"/>
+                            </svg>
+                        </button>
+                        <p class="mic-status" id="mic-status" role="status" aria-live="polite">Tap to start listening</p>
+                    </div>
+
+                    <!-- Volume meter -->
+                    <div class="identifier-volume" id="volume-meter" style="display:none;">
+                        <div class="volume-bar-bg">
+                            <div class="volume-bar-fill" id="volume-fill"></div>
+                        </div>
+                        <span class="volume-label">Volume</span>
+                    </div>
+
+                    <!-- Detected chord display -->
+                    <div class="identifier-result" id="result-area" style="display:none;">
+                        <div class="identifier-chord-name" id="detected-chord" aria-live="polite" aria-atomic="true">-</div>
+                        <div class="identifier-chord-full" id="detected-chord-full"></div>
+                        <div class="identifier-notes" id="detected-notes"></div>
+                        <div class="identifier-confidence">
+                            <div class="confidence-bar-bg">
+                                <div class="confidence-bar-fill" id="confidence-fill"></div>
+                            </div>
+                            <span class="confidence-label" id="confidence-label">0%</span>
+                        </div>
+                    </div>
+
+                    <!-- Chord diagrams (guitar + keyboard) -->
+                    <div class="identifier-diagrams" id="diagram-area" style="display:none;">
+                        <div class="identifier-diagram-tabs">
+                            <button type="button" class="identifier-tab active" data-tab="guitar">Guitar</button>
+                            <button type="button" class="identifier-tab" data-tab="keyboard">Keyboard</button>
+                        </div>
+                        <div class="identifier-diagram-content" id="diagram-guitar"></div>
+                        <div class="identifier-diagram-content" id="diagram-keyboard" style="display:none;"></div>
+                    </div>
+
+                    <!-- Chord progression tracker -->
+                    <div class="identifier-history" id="history-area" style="display:none;">
+                        <div class="history-header">
+                            <h4>Chord Progression</h4>
+                            <div class="history-actions">
+                                <button type="button" class="history-action-btn" id="copy-progression-btn" title="Copy progression">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                </button>
+                                <button type="button" class="history-action-btn" id="clear-progression-btn" title="Clear">
+                                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="history-chips" id="history-chips"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2>How the Chord Identifier Works</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/>
+                                <path d="M19 10v2a7 7 0 0 1-14 0v-2"/>
+                            </svg>
+                        </div>
+                        <h3>Play a Chord</h3>
+                        <p>Tap the microphone button and play a chord on your guitar, piano, or ukulele.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            </svg>
+                        </div>
+                        <h3>Instant Detection</h3>
+                        <p>Our audio engine analyzes frequencies in real-time and matches them to chord patterns.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+                            </svg>
+                        </div>
+                        <h3>See Name & Diagrams</h3>
+                        <p>Get the chord name, notes, and guitar/keyboard diagrams — all in your browser, nothing uploaded.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <div class="ad-container" data-swaram-ad-layout="in-article" data-swaram-ad-format="fluid" data-swaram-ad-slot="3762874972" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <!-- Why Section -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2>Why Use Our Chord Identifier?</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>100% Private</h3>
+                        <p>All processing happens in your browser. No audio is uploaded or stored — your mic data never leaves your device.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <h3>Real-Time Results</h3>
+                        <p>No waiting, no uploads. Play a chord and see the result in milliseconds. Perfect for practice sessions.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <h3>Any Instrument</h3>
+                        <p>Guitar, piano, ukulele, keyboard, mandolin — works with any pitched instrument. 221 chords recognized.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA to Chord Finder -->
+        <section class="about-section">
+            <div class="container">
+                <h2>Want Chords for a Full Song?</h2>
+                <div class="about-content">
+                    <p>Upload any audio file and our AI will detect all the chords and progressions for the entire song — with a playable timeline.</p>
+                    <a href="/chord-finder.html" class="btn" style="display:inline-block;margin-top:1rem;">Try Chord Finder</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <details class="faq-item">
+                        <summary><h3>How does the chord identifier work?</h3></summary>
+                        <p>Play a chord on your instrument near your device's microphone. The tool listens in real-time, detects pitch frequencies, identifies the notes, and matches them to known chord patterns to show you the chord name and diagrams.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>What instruments does it work with?</h3></summary>
+                        <p>Any pitched instrument — guitar, piano, ukulele, keyboard, mandolin, banjo, and more. Works best with a single instrument playing a clear chord in a quiet environment.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Does it record my audio?</h3></summary>
+                        <p>No. All audio processing happens locally in your browser using the Web Audio API. No audio data is sent to any server. Your privacy is fully protected.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>How many chords can it recognize?</h3></summary>
+                        <p>The chord identifier recognizes 221 chords across all 12 keys, including major, minor, 7th, major 7th, minor 7th, sus2, sus4, diminished, augmented, 6th, 9th, and half-diminished chords.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <div class="ad-container" data-swaram-ad-layout="in-article" data-swaram-ad-format="fluid" data-swaram-ad-slot="7510548297" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <!-- Donate section -->
+        <!-- SYNC: donate from templates/partials/donate.html -->
+        <section class="donate-section" id="donate">
+            <div class="container">
+                <h3>Support Swaram</h3>
+                <p>We keep everything completely free. Your support helps us improve the chord finder and add more songs.</p>
+                <div class="donate-options">
+                    <div class="razorpay-donate-btn" id="razorpay-btn-container"></div>
+                    <div class="upi-donate-option">
+                        <p class="upi-label">Or pay directly via UPI (India)</p>
+                        <a href="#" onclick="openUPI(); return false;" class="btn donate-btn donate-btn-secondary">Pay via UPI</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+        (function () {
+            var container = document.getElementById('razorpay-btn-container');
+            if (!container) return;
+            var loaded = false;
+            function loadRazorpay() {
+                if (loaded) return;
+                loaded = true;
+                var form = document.createElement('form');
+                var s = document.createElement('script');
+                s.src = 'https://checkout.razorpay.com/v1/payment-button.js';
+                s.setAttribute('data-payment_button_id', 'pl_SadQoYekBnNHJC');
+                s.async = true;
+                form.appendChild(s);
+                container.appendChild(form);
+            }
+            if ('IntersectionObserver' in window) {
+                var obs = new IntersectionObserver(function (entries) {
+                    if (entries[0].isIntersecting) { loadRazorpay(); obs.disconnect(); }
+                }, { rootMargin: '300px' });
+                obs.observe(container);
+            } else {
+                loadRazorpay();
+            }
+        })();
+        </script>
+
+    </main>
+
+    <!-- SYNC: footer from templates/partials/footer.html -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Swaram</h3>
+                    <p>Find Chords for Any Song &mdash; Free AI Chord Finder</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/chord-finder.html">Chord Finder</a></li>
+                        <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                        <li><a href="/chord-progressions.html">Progressions</a></li>
+                        <li><a href="/songs.html">Song Library</a></li>
+                        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@almightyone8205" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swaram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UPI modal -->
+    <div id="upi-modal" class="qr-modal-overlay" style="display:none;" onclick="if(event.target===this)closeUPI()">
+        <div class="qr-modal-content">
+            <button class="qr-modal-close" onclick="closeUPI()" aria-label="Close">&times;</button>
+            <h3>Scan to Donate via UPI</h3>
+            <img src="assets/donate-qr.png" alt="UPI QR Code" class="qr-modal-img">
+            <p class="qr-modal-upi-id">UPI ID: <strong>7306025928@upi</strong>
+                <button class="qr-modal-copy" onclick="navigator.clipboard.writeText('7306025928@upi').then(()=>{this.textContent='✓';setTimeout(()=>this.textContent='Copy',1500)})"
+                   >Copy</button>
+            </p>
+            <p class="qr-modal-hint">Open any UPI app on your phone and scan this QR code</p>
+        </div>
+    </div>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/chord-diagrams.js" defer></script>
+    <script src="js/chord-identifier.js" defer></script>
+</body>
+
+</html>

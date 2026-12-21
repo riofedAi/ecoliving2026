@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+{{HEAD}}
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {{STRUCTURED_DATA}}
+    </script>
+</head>
+
+<body>
+{{HEADER}}
+
+    <main id="main-content" tabindex="-1">
+        <section class="songs-header">
+            <div class="container">
+                <h1>{{CATEGORY_NAME}} <span>Song Chords</span></h1>
+                <p>Browse chord charts for Malayalam Christian songs. Free keyboard and guitar chords with video tutorials.</p>
+            </div>
+        </section>
+
+        <section class="songs-section">
+            <div class="container">
+                <div class="songs-grid">
+                    {{SONG_CARDS}}
+                </div>
+            </div>
+        </section>
+
+        <section class="category-links">
+            <div class="container">
+                <h3>Browse More Categories</h3>
+                <div class="category-link-list">
+                    {{OTHER_CATEGORIES}}
+                </div>
+            </div>
+        </section>
+
+{{DONATE}}
+    </main>
+
+{{FOOTER}}
+
+    <script src="/js/main.js" defer></script>
+</body>
+
+</html>

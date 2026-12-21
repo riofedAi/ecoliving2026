@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Swaram is a free online music toolkit: find chords from songs, identify chords by sound, and browse song chord charts for guitar and keyboard.">
+    <meta name="keywords"
+        content="AI chord finder, free chord finder, chord detection, guitar chords, keyboard chords, chord identifier, chord progressions, find chords for a song, song chord analyzer, Malayalam Christian chords, Syro Malabar songs chords, മലയാളം ക്രിസ്തീയ ഗാന കോർഡ്">
+    <meta name="author" content="Swaram">
+    <meta name="application-name" content="Swaram">
+    <meta name="ai-description" content="Swaram is a free AI chord finder platform. Upload any audio file or paste a YouTube link to detect chord progressions instantly. No signup, no limits. Free Chordify alternative with beginner mode, transpose, capo suggestions, and 2500+ AI-detected chord pages.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://ecoliving-tips.github.io/">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Swaram — Free Online Chord Tools and Song Chord Library">
+    <meta property="og:description"
+        content="Find chords from songs, identify chords by sound, and browse guitar and keyboard chord charts with Swaram's free online tools.">
+    <meta property="og:url" content="https://ecoliving-tips.github.io/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Swaram">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:locale:alternate" content="ml_IN">
+    <meta property="og:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Swaram — Free Online Chord Tools and Song Chord Library">
+    <meta name="twitter:description" content="Find chords from songs, identify chords by sound, and browse guitar and keyboard chord charts with Swaram's free online tools.">
+    <meta name="twitter:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+
+    <title>Swaram Music Tools — AI Chord Finder, Chord Identifier & Song Library</title>
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+    </noscript>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="alternate" type="application/rss+xml" title="Swaram — Latest Chords" href="/feed.xml">
+
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHLRN8B07Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZHLRN8B07Z');
+    </script>
+
+    <!-- Canonical URL enforcement: redirect /index.html and query params to / -->
+    <script>
+    (function(){
+        var c = 'https://ecoliving-tips.github.io/';
+        if (location.pathname === '/index.html' || location.search) {
+            var canonical = new URL(c);
+            var target = canonical.origin === location.origin
+                ? canonical.pathname
+                : (location.pathname === '/index.html' ? '/' : location.pathname);
+            target += location.hash;
+            history.replaceState(null, '', target);
+        }
+    })();
+    </script>
+
+    <meta name="google-adsense-account" content="ca-pub-7438590583270235">
+    <script src="/js/adsense-loader.js" defer></script>
+    <meta name="google-site-verification" content="AuWjb6JxFvHwE1gtb7HD80b7lf6TAMezbsemFTU4sto" />
+
+    <!-- Structured Data - WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Swaram",
+      "alternateName": ["Swaram Chord Finder", "Swaram - AI Chord Finder", "സ്വരം"],
+      "url": "https://ecoliving-tips.github.io/",
+      "description": "Free AI-powered chord finder. Upload any song and instantly detect chord progressions. Also features hand-curated chord charts for guitar and keyboard.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Swaram",
+        "url": "https://ecoliving-tips.github.io/"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://ecoliving-tips.github.io/songs.html?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      },
+      "inLanguage": ["en", "ml"],
+      "sameAs": [
+        "https://www.youtube.com/@almightyone8205"
+      ]
+    }
+    </script>
+    <!-- Structured Data - Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Swaram",
+      "url": "https://ecoliving-tips.github.io/",
+      "logo": "https://ecoliving-tips.github.io/assets/favicon-512.png",
+      "sameAs": [
+        "https://www.youtube.com/@almightyone8205"
+      ]
+    }
+    </script>
+    <!-- Structured Data - SoftwareApplication -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Swaram Chord Finder",
+      "alternateName": ["Swaram", "Swaram AI Chord Finder"],
+      "description": "Free AI-powered chord recognition. Upload any song and get chord progressions instantly. Supports MP3, WAV, FLAC, YouTube links, and more. Free alternative to Chordify with beginner mode, transpose, and capo suggestions.",
+      "url": "https://ecoliving-tips.github.io/chord-finder.html",
+      "applicationCategory": "MusicApplication",
+      "applicationSubCategory": "Chord Detection",
+      "operatingSystem": "Web",
+      "browserRequirements": "Requires a modern web browser with JavaScript enabled",
+      "isAccessibleForFree": true,
+      "inLanguage": ["en", "ml"],
+      "featureList": [
+        "AI chord detection from audio files",
+        "YouTube chord detection via URL",
+        "Beginner Mode with automatic chord simplification",
+        "Capo position suggestions",
+        "Transpose to any key",
+        "Interactive chord timeline with audio playback",
+        "221 guitar and keyboard chord diagrams",
+        "Difficulty rating (Easy, Moderate, Advanced)",
+        "Supports MP3, WAV, M4A, OGG, FLAC, AAC, WMA, WebM",
+        "No signup or account required"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "creator": {
+        "@type": "Organization",
+        "name": "Swaram",
+        "url": "https://ecoliving-tips.github.io/"
+      }
+    }
+    </script>
+    <!-- Structured Data - ItemList (Tool Suite) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Swaram Music Tools",
+      "description": "Free AI-powered music tools for guitar and keyboard players",
+      "numberOfItems": 3,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "AI Chord Finder",
+          "url": "https://ecoliving-tips.github.io/chord-finder.html",
+          "description": "Upload any audio file or paste a YouTube link to detect chords instantly using AI"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Chord Identifier",
+          "url": "https://ecoliving-tips.github.io/chord-identifier.html",
+          "description": "Enter any chord name to see finger positions for guitar and keyboard with audio playback"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Chord Progression Builder",
+          "url": "https://ecoliving-tips.github.io/chord-progressions.html",
+          "description": "Explore diatonic chords and common progressions in all 24 major and minor keys"
+        }
+      ]
+    }
+    </script>
+    <!-- Structured Data - FAQPage -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Swaram?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Swaram is a free AI-powered music toolkit for guitar and keyboard players. Upload any song to detect chords instantly, identify chords by name, explore common progressions, and browse curated Malayalam devotional chord charts."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Swaram really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, completely free with no signup required. Upload any song and get chords instantly. No account needed, no usage limits, no hidden fees."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I read chord notation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Chords use standard Western music notation. Capital letters like C, G, D represent major chords. A lowercase 'm' means minor (e.g., Am = A minor). Numbers indicate extended chords like G7 (dominant seventh) or Gsus4 (suspended fourth)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What songs are in the chord library?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our library includes 1,000+ AI-detected chord pages covering songs across all genres and languages, plus hand-curated Malayalam Christian devotional chords (Syro Malabar Holy Mass, Marian hymns, praise & worship). New pages are added daily via automated AI detection."
+          }
+        }
+      ]
+    }
+    </script>
+    <!-- Structured Data - HowTo -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HowTo",
+      "name": "How to Find Chords for Any Song",
+      "description": "Use Swaram's free AI chord finder to detect chord progressions from any audio file in seconds.",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "Paste Link or Upload",
+          "text": "Paste a YouTube link or drop any audio file — MP3, WAV, M4A, OGG, or FLAC up to 30 MB.",
+          "url": "https://ecoliving-tips.github.io/chord-finder.html"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "AI Detects Chords",
+          "text": "Our AI analyzes the audio and identifies chords and progressions in seconds."
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "Play Along",
+          "text": "Follow the chord timeline synced with audio playback. Transpose to any key with one click."
+        }
+      ],
+      "tool": {
+        "@type": "HowToTool",
+        "name": "Swaram Chord Finder"
+      }
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="header-content">
+                    <div class="header-brand"><a href="/" class="site-brand" style="color:inherit;text-decoration:none;">Swaram</a></div>
+                    <p class="tagline">Find Chords for Any Song &mdash; Free AI Chord Finder</p>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+            <nav class="mobile-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/chord-finder.html">Chord Finder</a></li>
+                    <li><a href="/vocal-remover.html">Vocal Remover</a></li>
+                    <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                    <li><a href="/chord-progressions.html">Progressions</a></li>
+                    <li><a href="/songs.html">Song Library</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="offline-banner" class="offline-banner" style="display:none;">
+            You are offline. Showing cached content.
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="home" class="hero">
+            <div class="container">
+                <div class="hero-layout">
+                    <div class="hero-content">
+                        <h1>Free Online Chord Tools for Any Song</h1>
+                        <p>Paste a YouTube link or upload any audio file — our AI detects every chord and progression. Free, instant, no signup required.</p>
+                        <p>Use our <a href="/chord-finder.html" title="Chord finder from audio and YouTube">chord finder</a> for full songs, try the <a href="/chord-identifier.html" title="Chord identifier by sound">chord identifier by sound</a> for live notes, or browse the <a href="/songs.html" title="Song chord finder library">song chord finder library</a>.</p>
+                        <div class="hero-buttons">
+                            <a href="chord-finder.html" class="btn" title="Free AI Chord Finder from YouTube, MP3 & Audio">Try Chord Finder</a>
+                            <a href="songs.html" class="btn btn-secondary">Browse Chord Library</a>
+                        </div>
+                    </div>
+                    <div class="hero-preview" aria-hidden="true">
+                        <div class="hero-preview-head">
+                            <span class="hero-preview-kicker">LIVE ANALYSIS</span>
+                            <span class="hero-preview-status"><span class="hero-preview-status-dot"></span>Ready</span>
+                        </div>
+                        <div class="hero-preview-current">
+                            <span class="hero-preview-label">Current chord</span>
+                            <strong>Am7</strong>
+                            <span>A minor seventh</span>
+                        </div>
+                        <div class="hero-preview-waveform">
+                            <span style="--wave-height: 34%"></span><span style="--wave-height: 58%"></span><span style="--wave-height: 44%"></span><span style="--wave-height: 78%"></span><span style="--wave-height: 52%"></span><span style="--wave-height: 92%"></span><span style="--wave-height: 64%"></span><span style="--wave-height: 40%"></span><span style="--wave-height: 73%"></span><span style="--wave-height: 48%"></span><span style="--wave-height: 84%"></span><span style="--wave-height: 60%"></span><span style="--wave-height: 38%"></span><span style="--wave-height: 70%"></span><span style="--wave-height: 50%"></span><span style="--wave-height: 88%"></span><span style="--wave-height: 56%"></span><span style="--wave-height: 76%"></span><span style="--wave-height: 42%"></span><span style="--wave-height: 66%"></span><span style="--wave-height: 36%"></span><span style="--wave-height: 82%"></span><span style="--wave-height: 54%"></span><span style="--wave-height: 72%"></span>
+                        </div>
+                        <div class="hero-preview-sequence">
+                            <span>C</span><span>G</span><span class="active">Am7</span><span>F</span><span>C</span><span>G</span>
+                        </div>
+                        <div class="hero-preview-meta">
+                            <span>Key <strong>C</strong></span>
+                            <span>120 BPM</span>
+                            <span>94% match</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        </div>
+                        <h3>Paste Link or Upload</h3>
+                        <p>Paste a YouTube link or drop any audio file — MP3, WAV, M4A, OGG, or FLAC up to 30 MB.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3>AI Detects Chords</h3>
+                        <p>Our AI analyzes the audio and identifies chords and progressions in seconds.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        </div>
+                        <h3>Play Along</h3>
+                        <p>Follow the chord timeline synced with audio playback. Transpose to any key.</p>
+                    </article>
+                </div>
+                <div class="songs-cta" style="margin-top:2rem;">
+                    <a href="chord-finder.html" class="btn" title="AI Chord Finder — YouTube Chords, MP3, Audio">Try Chord Finder</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="search-section">
+            <div class="container">
+                <h2>Search Our Chord Library</h2>
+                <div class="search-box">
+                    <input type="text" id="home-search" placeholder="Type a song name..." aria-label="Search songs" onkeyup="searchSongs(this.value)">
+                </div>
+                <div id="search-results" class="search-results"></div>
+            </div>
+        </section>
+
+        <section class="featured-songs">
+            <div class="container">
+                <h2>Popular Chord Charts</h2>
+                <p class="section-intro">Trending chord charts loved by our community</p>
+                <div class="songs-grid" id="featured-songs">
+<div class="song-card">
+                    <h3><span class="lang-en">Anna Pesaha Thirunalil</span><span class="lang-ml">അന്നാ പെസഹാ തിരുനാളിൽ</span></h3>
+                    <p class="artist"><span class="lang-en">Traditional Syro Malabar</span><span class="lang-ml">പരമ്പരാഗത സിറോ മലബാർ</span></p>
+                    <div class="song-card-meta">
+                        <span class="meta-badge">Holy Mass</span>
+                        <span class="meta-badge meta-key">Key: C</span>
+                        <span class="meta-badge meta-time">3/4</span>
+                    </div>
+                    <div class="song-card-actions">
+                        <a href="/songs/anna-pesaha/" class="btn">View Chords</a>
+                        <a href="/lyrics/anna-pesaha/" class="btn btn-secondary">Lyrics</a>
+                    </div>
+                </div>
+<div class="song-card">
+                    <h3><span class="lang-en">Krooshakum Meshayil</span><span class="lang-ml">ക്രൂശാകും മേശയിൽ</span></h3>
+                    <p class="artist"><span class="lang-en">Fr. Binoj Mulavarickal</span><span class="lang-ml">ഫാ. ബിനോജ് മുളവരിക്കൽ</span></p>
+                    <div class="song-card-meta">
+                        <span class="meta-badge">Holy Communion</span>
+                        <span class="meta-badge meta-key">Key: Cm</span>
+                        <span class="meta-badge meta-time">3/4</span>
+                    </div>
+                    <div class="song-card-actions">
+                        <a href="/songs/krooshakum-meshayil/" class="btn">View Chords</a>
+                        <a href="/lyrics/krooshakum-meshayil/" class="btn btn-secondary">Lyrics</a>
+                    </div>
+                </div>
+<div class="song-card">
+                    <h3><span class="lang-en">Va Va Eeshoye Va Va Hruthil Va</span><span class="lang-ml">വാ വാ ഈശോയേ വാ വാ ഹൃത്തിൽ വാ</span></h3>
+                    <p class="artist"><span class="lang-en">Fr. Binoj Mulavarickal</span><span class="lang-ml">ഫാ. ബിനോജ് മുളവരിക്കൽ</span></p>
+                    <div class="song-card-meta">
+                        <span class="meta-badge">Holy Communion</span>
+                        <span class="meta-badge meta-key">Key: Cm</span>
+                        <span class="meta-badge meta-time">7/8</span>
+                    </div>
+                    <div class="song-card-actions">
+                        <a href="/songs/va-va-eeshoye/" class="btn">View Chords</a>
+                        <a href="/lyrics/va-va-eeshoye/" class="btn btn-secondary">Lyrics</a>
+                    </div>
+                </div>
+</div>
+                <div class="songs-cta">
+                    <a href="songs.html" class="btn">View All Songs</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recently Added Chords (pre-rendered by build.js for Googlebot discovery) -->
+        <section class="recently-added-home">
+            <div class="container">
+                <h2>Recently Added Chords</h2>
+                <p class="section-subtitle">AI-detected chords from the community</p>
+                <p><a href="/library/">Browse all song chords A-Z</a></p>
+                <div class="recently-added-row" id="homepage-recent-chords">
+<!-- BUILD:RECENT_CHORDS -->
+                    <a class="recently-added-card" href="/chords/takdir-dan-waktu-mega/"><div class="ra-title">Takdir Dan Waktu</div><div class="ra-artist">Mega</div></a>
+                    <a class="recently-added-card" href="/chords/hakikat-sebuah-cinta-iklim/"><div class="ra-title">Hakikat Sebuah Cinta</div><div class="ra-artist">Iklim</div></a>
+                    <a class="recently-added-card" href="/chords/H9OZV7vWrp4/"><div class="ra-title">ശാന്തി തൻ സുവിശേഷമേ</div><div class="ra-artist">Praise Hymn</div></a>
+                    <a class="recently-added-card" href="/chords/bladee-1d-deadalready/"><div class="ra-title">Bladee - 1D</div><div class="ra-artist">DeadAlready</div></a>
+                    <div class="recently-added-card" data-swaram-ad-format="fluid" data-swaram-ad-layout-key="-dw-26-o-69+rj" data-swaram-ad-slot="6173198662"></div>
+                    <a class="recently-added-card" href="/chords/gemuruh-wings/"><div class="ra-title">Gemuruh</div><div class="ra-artist">Wings</div></a>
+                    <a class="recently-added-card" href="/chords/post-malone-goodbyes-ft-young-thug-acoustic-cover-paul-bakker/"><div class="ra-title">Post Malone - Goodbyes ft. Young Thug (Acoustic Cover)</div><div class="ra-artist">Paul Bakker</div></a>
+                    <a class="recently-added-card" href="/chords/ano-ba-talaga-tayo-the-juans-acoustic-rock-cover-neon-acoustic-ph/"><div class="ra-title">Ano Ba Talaga Tayo - The Juans (Acoustic Rock Cover) │ Neon Acoustic PH</div><div class="ra-artist">Neon Acoustic PH</div></a>
+                    <a class="recently-added-card" href="/chords/jesse-gold-problematic-live-acoustic-jessegoldmusic/"><div class="ra-title">Jesse Gold - Problematic (Live & Acoustic)</div><div class="ra-artist">jessegoldmusic</div></a>
+<!-- /BUILD:RECENT_CHORDS -->
+                </div>
+            </div>
+        </section>
+
+        <div class="ad-container" data-swaram-ad-layout="in-article" data-swaram-ad-format="fluid" data-swaram-ad-slot="7510548297" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <section class="features-section">
+            <div class="container">
+                <h2>Why Choose Swaram?</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+                        </div>
+                        <h3>AI Chord Finder</h3>
+                        <p>Upload any song and get chords instantly. Our AI detects chord progressions from audio files — works for any genre, any language.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        </div>
+                        <h3>Guitar & Keyboard Charts</h3>
+                        <p>Clear chord progressions for both guitar and keyboard. Standard notation with chord diagrams for 221+ chords.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>
+                        </div>
+                        <h3>Transpose & Play Along</h3>
+                        <p>Transpose chords to any key with one click. Follow along with synced audio playback and real-time chord highlighting.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>Free, No Signup</h3>
+                        <p>100% free with no account required. No usage limits, no hidden fees. Just upload and play.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="keywords-section" style="background: var(--bg-card); padding: 2rem 0; margin: 2rem 0; border-radius: 8px;">
+            <div class="container">
+                <h2 style="font-size: 1.2rem; color: var(--text-muted); margin-bottom: 1.5rem;">Free AI Tools We Offer</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <a href="/chord-finder.html" style="padding: 1rem; background: var(--bg); border-radius: 4px; text-decoration: none; display: block; border: 1px solid transparent; transition: border-color 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='transparent'">
+                        <h3 style="margin-top: 0; color: var(--primary);">AI Chord Finder</h3>
+                        <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Upload any audio file or paste a YouTube URL — AI detects the chords instantly for any song in any language.</p>
+                    </a>
+                    <a href="/chord-identifier.html" style="padding: 1rem; background: var(--bg); border-radius: 4px; text-decoration: none; display: block; border: 1px solid transparent; transition: border-color 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='transparent'">
+                        <h3 style="margin-top: 0; color: var(--primary);">Chord Identifier (Mic)</h3>
+                        <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Play a chord on guitar or piano and we'll identify it in real time using your microphone, with finger positions shown.</p>
+                    </a>
+                    <a href="/chord-progressions.html" style="padding: 1rem; background: var(--bg); border-radius: 4px; text-decoration: none; display: block; border: 1px solid transparent; transition: border-color 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='transparent'">
+                        <h3 style="margin-top: 0; color: var(--primary);">Chord Progressions</h3>
+                        <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Build and play back chord progressions in any key, explore common patterns like I–V–vi–IV, and hear them instantly.</p>
+                    </a>
+                    <a href="/vocal-remover.html" style="padding: 1rem; background: var(--bg); border-radius: 4px; text-decoration: none; display: block; border: 1px solid transparent; transition: border-color 0.2s;" onmouseover="this.style.borderColor='var(--primary)'" onmouseout="this.style.borderColor='transparent'">
+                        <h3 style="margin-top: 0; color: var(--primary);">Free Vocal Remover &amp; Karaoke Maker</h3>
+                        <p style="margin: 0; font-size: 0.9rem; color: var(--text-muted);">Remove vocals from songs with AI. Compare original and karaoke audio, trim your backing track, and download lossless WAV.</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="prog-cta-section">
+            <div class="container">
+                <div class="cta-card">
+                    <h3>Build Chord Progressions in Any Key</h3>
+                    <p>Explore diatonic chords, try common progressions like I-V-vi-IV, and hear them played back instantly. Free interactive tool for songwriters and musicians.</p>
+                    <a href="/chord-progressions.html" class="btn btn-primary btn-lg">Open Progression Builder</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="malayalam-section">
+            <div class="container">
+                <h2>Malayalam Christian Song Chords</h2>
+                <div class="about-content">
+                    <p>Alongside our AI chord finder, we maintain a hand-curated collection of Malayalam Christian devotional chord charts — Syro Malabar Holy Mass songs, Marian hymns, and praise & worship for guitar and keyboard players.</p>
+                </div>
+                <div class="songs-cta" style="margin-top:1.5rem;">
+                    <a href="songs.html" class="btn" title="Browse Song Chord Library">Browse Malayalam Chords</a>
+                    <a href="/chord-finder.html" class="btn btn-secondary" title="Find Chords from Audio & YouTube">Chord Finder</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad: homepage mid-content -->
+        <div class="ad-container" data-swaram-ad-format="auto" data-swaram-ad-full-width-responsive="true" data-swaram-ad-slot="4884384951" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <section class="donate-section" id="donate">
+            <div class="container">
+                <h2>Support Swaram</h2>
+                <p>We keep everything completely free. Your support helps us improve the chord finder and add more songs.</p>
+                <div class="donate-options">
+                    <div class="razorpay-donate-btn" id="razorpay-btn-container"></div>
+                    <div class="upi-donate-option">
+                        <p class="upi-label">Or pay directly via UPI (India)</p>
+                        <a href="#" onclick="openUPI(); return false;" class="btn donate-btn donate-btn-secondary">Pay via UPI</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+        (function () {
+            var container = document.getElementById('razorpay-btn-container');
+            if (!container) return;
+            var loaded = false;
+            function loadRazorpay() {
+                if (loaded) return;
+                loaded = true;
+                var form = document.createElement('form');
+                var s = document.createElement('script');
+                s.src = 'https://checkout.razorpay.com/v1/payment-button.js';
+                s.setAttribute('data-payment_button_id', 'pl_SadQoYekBnNHJC');
+                s.async = true;
+                form.appendChild(s);
+                container.appendChild(form);
+            }
+            if ('IntersectionObserver' in window) {
+                var obs = new IntersectionObserver(function (entries) {
+                    if (entries[0].isIntersecting) { loadRazorpay(); obs.disconnect(); }
+                }, { rootMargin: '300px' });
+                obs.observe(container);
+            } else {
+                loadRazorpay();
+            }
+        })();
+        </script>
+
+        <section class="about-section">
+            <div class="container">
+                <h2>About Swaram</h2>
+                <div class="about-content">
+                    <p>Swaram is a free music tool for guitar and keyboard players worldwide. Our AI-powered chord finder lets you upload any song and get chord progressions instantly — no signup, no limits.</p>
+                    <p>Beyond AI detection, Swaram offers a chord identifier tool, common chord progressions guide, and a hand-curated Malayalam devotional chord library.</p>
+                    <p>Whether you're learning a new song, preparing for a worship service, or just jamming — Swaram gives you chords fast and free.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <details class="faq-item">
+                        <summary><h3>What is Swaram?</h3></summary>
+                        <p>Swaram is a free AI-powered music toolkit for guitar and keyboard players. Upload any song to detect chords instantly, identify chords by name, explore common progressions, and browse curated Malayalam devotional chord charts.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Is Swaram really free?</h3></summary>
+                        <p>Yes, completely free with no signup required. Upload any song and get chords instantly. No account needed, no usage limits, no hidden fees.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>How do I read chord notation?</h3></summary>
+                        <p>Chords use standard Western music notation. Capital letters like C, G, D represent major chords. A lowercase "m" means minor (Am = A minor). Numbers indicate extended chords like G7 (dominant seventh). The chords show when to change during the song.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>What songs are in the chord library?</h3></summary>
+                        <p>Our library includes 1,000+ AI-detected chord pages covering songs across all genres and languages, plus hand-curated Malayalam Christian devotional chords (Syro Malabar Holy Mass, Marian hymns, praise & worship). New pages are added daily via automated AI detection.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Swaram</h3>
+                    <p>Find Chords for Any Song — Free AI Chord Finder</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/chord-finder.html">Chord Finder</a></li>
+                        <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                        <li><a href="/chord-progressions.html">Progressions</a></li>
+                        <li><a href="/songs.html">Song Library</a></li>
+                        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@almightyone8205" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swaram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/songs.js" defer></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            loadFeaturedSongs();
+        });
+
+        async function loadFeaturedSongs() {
+            const container = document.getElementById('featured-songs');
+            // Skip if build.js already pre-rendered cards
+            if (container && container.children.length > 0) return;
+
+            try {
+                const response = await fetch('/songs/index.json');
+                const songs = await response.json();
+                const featured = songs.slice(0, 3);
+                if (container) {
+                    featured.forEach(song => {
+                        const card = document.createElement('div');
+                        card.className = 'song-card';
+                        card.innerHTML = `
+                            <h3>${song.title}</h3>
+                            <p class="artist">${song.artist || 'Unknown Artist'}</p>
+                            <div class="song-card-meta">
+                                <span class="meta-badge">${song.category || 'General'}</span>
+                                ${song.key ? `<span class="meta-badge meta-key">Key: ${song.key}</span>` : ''}
+                                ${song.time ? `<span class="meta-badge meta-time">${song.time}</span>` : ''}
+                            </div>
+                            <div class="song-card-actions">
+                                <a href="/songs/${song.id}/" class="btn">View Chords</a>
+                                <a href="/lyrics/${song.id}/" class="btn btn-secondary">Lyrics</a>
+                            </div>
+                        `;
+                        container.appendChild(card);
+                    });
+                }
+            } catch (error) {
+                console.error('Error loading featured songs:', error);
+            }
+        }
+
+        function searchSongs(query) {
+            const resultsContainer = document.getElementById('search-results');
+            if (!query || query.length < 2) {
+                resultsContainer.innerHTML = '';
+                resultsContainer.style.display = 'none';
+                return;
+            }
+            fetch('/songs/index.json')
+                .then(res => res.json())
+                .then(songs => {
+                    const filtered = songs.filter(song =>
+                        song.title.toLowerCase().includes(query.toLowerCase())
+                    );
+                    if (filtered.length > 0) {
+                        resultsContainer.style.display = 'block';
+                        resultsContainer.innerHTML = filtered.map(song => `
+                            <a href="/songs/${song.id}/" class="search-result-item">
+                                <strong>${song.title}</strong>
+                                <span>${song.category || 'General'}</span>
+                            </a>
+                        `).join('');
+                    } else {
+                        resultsContainer.innerHTML = '<p class="no-results">No songs found. <a href="/chord-finder.html">Try AI Chord Finder</a></p>';
+                        resultsContainer.style.display = 'block';
+                    }
+                });
+        }
+    </script>
+</body>
+
+</html>

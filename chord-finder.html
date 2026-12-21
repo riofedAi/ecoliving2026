@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Free online chord finder from audio and YouTube. Upload an MP3 or paste a song link to detect chords, key, and progressions instantly.">
+    <meta name="keywords"
+        content="chord finder, chord finder from audio, find chords from audio, mp3 to chords, chord finder mp3, youtube chord finder, find chords from youtube, guitar chord finder from audio, ai chord finder from audio, audio to chords, chordify alternative, free chord finder, chord detection online, song chord analyzer, what chords are in this song, automatic chord detection, beginner guitar chords, capo suggestions">
+    <meta name="author" content="Swaram">
+    <meta name="application-name" content="Swaram">
+    <meta name="ai-description" content="Swaram AI Chord Finder — upload any MP3, WAV, FLAC, or paste a YouTube link to detect chords instantly. Free alternative to Chordify with beginner mode, chord simplification, capo suggestions, transpose, and 221 chord diagrams. No signup, no limits, works for any song in any language.">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), camera=(), browsing-topics=(), publickey-credentials-get=()">
+    <link rel="canonical" href="https://ecoliving-tips.github.io/chord-finder.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Online Chord Finder from Audio and YouTube | Swaram">
+    <meta property="og:description"
+        content="Upload an MP3 or paste a YouTube link to find chords, key, and progressions online in seconds.">
+    <meta property="og:url" content="https://ecoliving-tips.github.io/chord-finder.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Swaram">
+    <meta property="og:locale" content="en_IN">
+    <meta property="og:locale:alternate" content="ml_IN">
+    <meta property="og:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Online Chord Finder from Audio and YouTube | Swaram">
+    <meta name="twitter:description"
+        content="Find chords, key, and progressions from an MP3 or YouTube link with Swaram's free online chord finder.">
+    <meta name="twitter:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+
+    <title>Online Chord Finder from Audio and YouTube | Swaram</title>
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap">
+    </noscript>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+    <link rel="manifest" href="manifest.json">
+    <link rel="alternate" type="application/rss+xml" title="Swaram — Latest Chords" href="/feed.xml">
+
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHLRN8B07Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZHLRN8B07Z');
+    </script>
+
+    <meta name="google-adsense-account" content="ca-pub-7438590583270235">
+    <script src="/js/adsense-loader.js" defer></script>
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "Swaram Chord Finder",
+        "description": "Free chord finder, chord analyzer, and chord recognizer. Upload an MP3 or audio file, or paste a YouTube link to detect chords instantly.",
+        "url": "https://ecoliving-tips.github.io/chord-finder.html",
+        "applicationCategory": "MusicApplication",
+        "operatingSystem": "Web",
+        "featureList": "YouTube chord detection, Audio file upload, Chord timeline, Transpose, Beginner Mode, Capo suggestions",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "isPartOf": {
+            "@type": "WebSite",
+            "name": "Swaram",
+            "url": "https://ecoliving-tips.github.io/"
+        }
+    }
+    </script>
+
+    <!-- FAQ structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "How does the AI chord finder work?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Upload an audio file (MP3, WAV, M4A, OGG, or FLAC) and our AI analyzes the harmonic content to detect chords and progressions. Results include a playable chord timeline synced with your audio."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What audio formats are supported?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Swaram supports MP3, WAV, M4A, OGG, FLAC, AAC, WMA, and WebM audio files up to 30 MB. For best results, use high-quality audio recordings."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I find chords for any song?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes! Our AI chord finder works with any genre and any language — pop, rock, jazz, classical, worship, Bollywood, and more. Just upload an audio file and get chords instantly."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How accurate is the AI chord detection?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Our AI uses advanced harmonic analysis to detect chords with good accuracy. Results work best with clear recordings. You can transpose the detected chords to any key with one click."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I find chords from a YouTube video?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes! Just paste any YouTube link and Swaram will automatically extract the audio and detect chords. No need to download the song first — it works directly from the YouTube URL."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is the chord finder really free?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Swaram is 100% free with no signup required. Upload audio files or paste YouTube links as many times as you want — no usage limits, no hidden fees."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do I need to download a YouTube video to find chords?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "No. Simply paste the YouTube URL into Swaram's chord finder and it extracts the audio automatically. No downloads, no extra software needed."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Is Swaram a free alternative to Chordify?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes! Swaram is a completely free alternative to Chordify with no signup or subscription required. Upload MP3 files or paste YouTube links to detect chords instantly — unlimited uses, no paywall, and it works for any song in any language."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What is the best free chord finder in 2026?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Swaram is one of the best free chord finders available in 2026. It uses AI to detect chords from any audio file or YouTube link with no signup, no usage limits, and no subscription. It includes features like Beginner Mode with automatic chord simplification, capo suggestions, transpose, and 221 interactive chord diagrams for guitar and keyboard — all completely free."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can Swaram detect chords from YouTube videos for free?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, Swaram can detect chords from any YouTube video completely free. Just paste the YouTube URL, and the AI extracts the audio and identifies chords, key, and timing automatically. No video download required, no account needed, and there are no daily limits. This makes it one of the few tools that offers free unlimited YouTube chord detection."
+                }
+            }
+        ]
+    }
+    </script>
+
+    <!-- BreadcrumbList structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+            {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://ecoliving-tips.github.io/"
+            },
+            {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Chord Finder",
+                "item": "https://ecoliving-tips.github.io/chord-finder.html"
+            }
+        ]
+    }
+    </script>
+
+    <!-- HowTo structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "HowTo",
+        "name": "How to Find Chords from a YouTube Video",
+        "description": "Use Swaram's free AI chord finder to detect chords from any YouTube video in seconds.",
+        "step": [
+            {
+                "@type": "HowToStep",
+                "name": "Paste YouTube Link",
+                "text": "Copy the YouTube URL of any song and paste it into Swaram's chord finder."
+            },
+            {
+                "@type": "HowToStep",
+                "name": "AI Detects Chords",
+                "text": "Our AI automatically extracts the audio and analyzes it to identify chords and progressions."
+            },
+            {
+                "@type": "HowToStep",
+                "name": "Play Along",
+                "text": "Follow the chord timeline synced with the YouTube video. Transpose to any key with one click."
+            }
+        ],
+        "tool": {
+            "@type": "HowToTool",
+            "name": "Swaram Chord Finder"
+        },
+        "totalTime": "PT2M"
+    }
+    </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <!-- SYNC: header from templates/partials/header.html -->
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="header-content">
+                    <div class="header-brand"><a href="/" class="site-brand" style="color:inherit;text-decoration:none;">Swaram</a></div>
+                    <p class="tagline">Find Chords for Any Song &mdash; Free AI Chord Finder</p>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+            <nav class="mobile-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/chord-finder.html">Chord Finder</a></li>
+                    <li><a href="/vocal-remover.html">Vocal Remover</a></li>
+                    <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                    <li><a href="/chord-progressions.html">Progressions</a></li>
+                    <li><a href="/songs.html">Song Library</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="offline-banner" class="offline-banner" style="display:none;">
+            You are offline. Showing cached content.
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <!-- Input Section -->
+        <section class="generate-header">
+            <div class="container">
+                <h1>Online Chord Finder from Audio, MP3 & YouTube</h1>
+                <p>Upload any audio file or paste a YouTube link — get chords instantly.</p>
+                <p>Looking for a quick single-chord check? Try our <a href="/chord-identifier.html" title="Chord identifier by sound">chord identifier by sound</a>. Want to remove vocals or isolate instruments? Use our <a href="/vocal-remover.html" title="Vocal remover and stem separator">vocal remover and stem separator</a>. Need ready pages by song? Open the <a href="/songs.html" title="Song chord finder library">song chord finder library</a>.</p>
+            </div>
+        </section>
+
+        <section class="generate-input-section">
+            <div class="container">
+                <div class="generate-form">
+                    <!-- File upload -->
+                    <div class="form-group">
+                        <label id="upload-label" for="file-input">Drop an audio file</label>
+                        <div class="upload-area" id="upload-area" role="button" tabindex="0" aria-labelledby="upload-label" aria-controls="file-input">
+                            <div class="upload-icon">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                            </div>
+                            <p class="upload-text">Drag & drop your audio here, or tap to browse</p>
+                            <p class="upload-hint">MP3, WAV, M4A, MP4, OGG, OPUS, FLAC — up to 30 MB</p>
+                            <input type="file" id="file-input" accept=".mp3,.wav,.m4a,.mp4,.ogg,.opus,.flac,.aac,.wma,.webm" hidden>
+                        </div>
+                        <div class="selected-file" id="selected-file" style="display:none;">
+                            <span class="file-name" id="file-name"></span>
+                            <button type="button" class="file-remove" id="file-remove" aria-label="Remove file">&times;</button>
+                        </div>
+                    </div>
+
+                    <!-- Or divider -->
+                    <div class="input-divider">
+                        <span>or</span>
+                    </div>
+
+                    <!-- YouTube URL input -->
+                    <div class="form-group">
+                        <label>Paste a YouTube link</label>
+                        <div class="youtube-url-group">
+                            <svg class="youtube-url-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                            </svg>
+                            <input type="url" class="youtube-url-input" id="youtube-url" placeholder="https://youtube.com/watch?v=..." autocomplete="off" spellcheck="false">
+                            <button type="button" class="youtube-url-clear" id="youtube-url-clear" aria-label="Clear URL" style="display:none;">&times;</button>
+                        </div>
+                        <div class="youtube-fetch-status" id="youtube-fetch-status" role="status" style="display:none;"></div>
+                    </div>
+
+                    <button type="button" class="btn generate-btn" id="generate-btn">
+                        Find Chords
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Progress Section -->
+        <section class="generate-progress" id="progress-section" role="status" aria-live="polite" style="display:none;">
+            <div class="container">
+                <div class="progress-card">
+                    <div class="progress-steps">
+                        <div class="progress-step" id="step-youtube-fetch" style="display:none;">
+                            <div class="step-indicator"></div>
+                            <span>Fetching audio from YouTube...</span>
+                        </div>
+                        <div class="progress-step" id="step-analyze">
+                            <div class="step-indicator"></div>
+                            <span>Our AI is transcribing the chords for you...</span>
+                            <div class="warmup-hint" id="warmup-hint" style="display:none">Server is waking up — first request takes a bit longer...</div>
+                        </div>
+                        <div class="progress-step" id="step-done">
+                            <div class="step-indicator"></div>
+                            <span>Chords ready! Let's play.</span>
+                        </div>
+                    </div>
+                    <div class="progress-bar-container">
+                        <div class="progress-bar" id="progress-bar"></div>
+                    </div>
+                </div>
+                <div class="ad-container loading-ad-container" data-swaram-ad-slot="7291819152" data-swaram-ad-format="auto" data-swaram-ad-full-width-responsive="true" style="text-align:center; margin: 2rem auto 0; max-width: 728px;"></div>
+            </div>
+        </section>
+
+        <!-- Error Section -->
+        <section class="generate-error" id="error-section" role="alert" style="display:none;">
+            <div class="container">
+                <div class="error-card">
+                    <h3>Oops!</h3>
+                    <p id="error-message">Something broke while figuring out the chords. Give it another shot.</p>
+                    <button type="button" class="btn" onclick="resetGenerator()">Try Again</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Results Section -->
+        <section class="generate-results" id="results-section" style="display:none;">
+            <div class="container">
+                <div class="analysis-summary" id="analysis-summary" role="status" aria-live="polite" hidden>
+                    <div class="analysis-summary-header">
+                        <strong class="analysis-summary-status" id="analysis-summary-status">Analysis complete</strong>
+                        <span class="analysis-summary-source" id="analysis-summary-source"></span>
+                    </div>
+                    <dl class="analysis-summary-stats">
+                        <div class="analysis-summary-stat">
+                            <dt>Detected chord events</dt>
+                            <dd id="analysis-chord-count">-</dd>
+                        </div>
+                        <div class="analysis-summary-stat" id="analysis-key-stat" hidden>
+                            <dt>Detected key</dt>
+                            <dd id="analysis-key">-</dd>
+                        </div>
+                        <div class="analysis-summary-stat" id="analysis-duration-stat" hidden>
+                            <dt>Source duration</dt>
+                            <dd id="analysis-duration">-</dd>
+                        </div>
+                        <div class="analysis-summary-stat">
+                            <dt>Analysis time</dt>
+                            <dd id="analysis-elapsed">-</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <!-- Audio player -->
+                <div id="audio-player-container" class="audio-player-container" style="display:none;">
+                    <audio id="audio-player" preload="auto" playsinline webkit-playsinline></audio>
+                    <div class="audio-controls">
+                        <button type="button" class="audio-play-btn" id="audio-play-btn" aria-label="Play">
+                            <svg id="play-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <polygon points="5,3 19,12 5,21"/>
+                            </svg>
+                            <svg id="pause-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display:none;">
+                                <rect x="6" y="4" width="4" height="16"/>
+                                <rect x="14" y="4" width="4" height="16"/>
+                            </svg>
+                        </button>
+                        <span class="audio-time" id="audio-current-time">0:00</span>
+                        <input type="range" class="audio-seek" id="audio-seek" min="0" max="100" value="0">
+                        <span class="audio-time" id="audio-duration">0:00</span>
+                    </div>
+                </div>
+                <!-- YouTube embed player (shown when using YouTube URL) -->
+                <div id="youtube-player-container" class="youtube-player-container" style="display:none;">
+                    <div id="youtube-player"></div>
+                </div>
+
+                <!-- Mode toggle & Transpose controls -->
+                <div class="song-practice-surface">
+                <div class="song-toolbar">
+                    <div class="simplify-toggle">
+                        <button type="button" class="simplify-tab active" id="mode-original">Original</button>
+                        <button type="button" class="simplify-tab" id="mode-beginner">Beginner</button>
+                    </div>
+                    <div class="song-controls">
+                        <div class="transpose-controls">
+                            <button type="button" class="ctrl-btn" id="transpose-down" aria-label="Transpose down">-</button>
+                            <span class="transpose-display"><span>Transpose:</span> <strong id="transpose-value">0</strong></span>
+                            <button type="button" class="ctrl-btn" id="transpose-up" aria-label="Transpose up">+</button>
+                            <button type="button" class="ctrl-btn ctrl-btn-text" id="transpose-reset" aria-label="Reset transpose">Reset</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Beginner mode info (capo + difficulty) -->
+                <div class="beginner-info" id="beginner-info" style="display:none;">
+                    <span class="meta-badge beginner-capo" id="capo-display"></span>
+                    <span class="meta-badge beginner-difficulty" id="difficulty-display"></span>
+                </div>
+
+                <!-- Current chord display — integrated Now Playing panel -->
+                <div class="current-chord-display" id="now-playing-panel" data-mode="diagram">
+                    <div class="current-chord-header">
+                        <div class="current-chord-label">Now Playing</div>
+                        <div class="npp-controls">
+                            <div class="npp-toggle" id="npp-mode-toggle" role="group" aria-label="Display mode">
+                                <button class="npp-btn active" data-mode="diagram">Diagrams</button>
+                                <button class="npp-btn" data-mode="chords">Chords</button>
+                            </div>
+                            <div class="npp-toggle" id="npp-instrument-toggle" role="group" aria-label="Instrument">
+                                <button class="npp-btn active" data-instrument="guitar">Guitar</button>
+                                <button class="npp-btn" data-instrument="keyboard">Keyboard</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="npp-cards">
+                        <div class="npp-card current">
+                            <div class="npp-diagram"></div>
+                            <div class="npp-chord-name" id="current-chord">—</div>
+                            <div class="npp-label">Now</div>
+                        </div>
+                        <div class="npp-card next">
+                            <div class="npp-diagram"></div>
+                            <div class="npp-chord-name">—</div>
+                            <div class="npp-label">Next</div>
+                        </div>
+                        <div class="npp-card next2">
+                            <div class="npp-diagram"></div>
+                            <div class="npp-chord-name">—</div>
+                            <div class="npp-label">After</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chord timeline -->
+                <div class="chord-timeline-wrapper">
+                    <div class="chord-timeline" id="chord-timeline">
+                        <!-- Chord blocks inserted by JS -->
+                    </div>
+                </div>
+                </div>
+
+                <!-- Actions -->
+                <div class="generate-actions">
+                    <button type="button" class="btn" id="new-btn" onclick="resetGenerator()">Try Another Song</button>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- How It Works -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2>How It Works</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        </div>
+                        <h3>Paste Link or Upload</h3>
+                        <p>Paste a YouTube link or drop any audio file — MP3, WAV, M4A, OGG, or FLAC up to 30 MB.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                        </div>
+                        <h3>AI Detects Chords</h3>
+                        <p>Our AI analyzes the audio and identifies chords and progressions in seconds.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        </div>
+                        <h3>Play Along</h3>
+                        <p>Follow the chord timeline synced with audio playback. Transpose to any key.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ad: between explanatory sections, away from result controls -->
+        <div class="ad-container" data-swaram-ad-layout="in-article" data-swaram-ad-format="fluid" data-swaram-ad-slot="3762874972" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <!-- Why Use Our Chord Finder -->
+        <section class="how-it-works-section">
+            <div class="container">
+                <h2>Why Use Our Chord Finder?</h2>
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h3>100% Free, No Signup</h3>
+                        <p>No account needed, no usage limits, no hidden fees. Upload any song and get chords instantly.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        </div>
+                        <h3>Works for Any Song</h3>
+                        <p>Pop, rock, jazz, classical, worship, Bollywood — our AI handles any genre and any language.</p>
+                    </article>
+                    <article class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                        </div>
+                        <h3>Beginner-Friendly</h3>
+                        <p>Toggle Beginner Mode to auto-simplify complex chords into easy open chords with smart capo suggestions. Perfect for new guitar players.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Supported Formats -->
+        <section class="about-section">
+            <div class="container">
+                <h2>Supported Audio Formats</h2>
+                <div class="about-content">
+                    <p>Upload audio files in MP3, WAV, M4A, OGG, FLAC, AAC, WMA, or WebM format — up to 30 MB. You can also paste any YouTube link to find chords directly — no need to download the video first. For best chord detection results, use high-quality recordings with clear instrumentation. Our AI chord finder works with studio tracks, live recordings, and acoustic performances alike.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEO content: How to use each input method -->
+        <section class="about-section">
+            <div class="container">
+                <h2>How to Find Chords for Any Song</h2>
+                <div class="about-content">
+                    <details class="seo-disclosure">
+                        <summary><h3>Convert MP3 to Chords</h3></summary>
+                    <p>Have an MP3 file on your device? Just drag and drop it into the upload area above. Swaram's AI analyzes the audio and extracts the chord progression in seconds. Works with any MP3 — studio recordings, live performances, or practice sessions.</p>
+                    </details>
+
+                    <details class="seo-disclosure">
+                        <summary><h3>Find Chords from a YouTube Video</h3></summary>
+                    <p>Copy the URL of any YouTube video and paste it into the input field. Swaram automatically extracts the audio from the video and detects every chord. No need to download the video or install browser extensions — just paste the link and play along.</p>
+                    </details>
+
+                    <details class="seo-disclosure">
+                        <summary><h3>Audio to Chords — Any Format Supported</h3></summary>
+                    <p>Beyond MP3, Swaram supports WAV, M4A, OGG, FLAC, AAC, WMA, and WebM audio files. Whether you recorded a song on your phone or have a high-quality FLAC file, our AI chord finder handles it all — any song, any genre, any language.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section (visible, matches JSON-LD) -->
+        <section class="faq-section">
+            <div class="container">
+                <h2>Frequently Asked Questions</h2>
+                <div class="faq-grid">
+                    <details class="faq-item">
+                        <summary><h3>How does the AI chord finder work?</h3></summary>
+                        <p>Upload an audio file (MP3, WAV, M4A, OGG, or FLAC) and our AI analyzes the harmonic content to detect chords and progressions. Results include a playable chord timeline synced with your audio.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>What audio formats are supported?</h3></summary>
+                        <p>Swaram supports MP3, WAV, M4A, OGG, FLAC, AAC, WMA, and WebM audio files up to 30 MB. For best results, use high-quality audio recordings.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Can I find chords for any song?</h3></summary>
+                        <p>Yes! Our AI chord finder works with any genre and any language — pop, rock, jazz, classical, worship, Bollywood, and more. Just upload an audio file and get chords instantly.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>How accurate is the AI chord detection?</h3></summary>
+                        <p>Our AI uses advanced harmonic analysis to detect chords with good accuracy. Results work best with clear recordings. You can transpose the detected chords to any key with one click.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Can I find chords from a YouTube video?</h3></summary>
+                        <p>Yes! Just paste any YouTube link and Swaram will automatically extract the audio and detect chords. No need to download the song first — it works directly from the YouTube URL.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Is the chord finder really free?</h3></summary>
+                        <p>Yes, Swaram is 100% free with no signup required. Upload audio files or paste YouTube links as many times as you want — no usage limits, no hidden fees.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Do I need to download a YouTube video to find chords?</h3></summary>
+                        <p>No. Simply paste the YouTube URL into Swaram's chord finder and it extracts the audio automatically. No downloads, no extra software needed.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Is Swaram a free alternative to Chordify?</h3></summary>
+                        <p>Yes! Swaram is a completely free alternative to Chordify with no signup or subscription required. Upload MP3 files or paste YouTube links to detect chords instantly — unlimited uses, no paywall, and it works for any song in any language.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>What is the best free chord finder in 2026?</h3></summary>
+                        <p>Swaram is one of the best free chord finders available in 2026. It uses AI to detect chords from any audio file or YouTube link with no signup, no usage limits, and no subscription. It includes Beginner Mode with automatic chord simplification, capo suggestions, transpose, and 221 interactive chord diagrams — all completely free.</p>
+                    </details>
+                    <details class="faq-item">
+                        <summary><h3>Can Swaram detect chords from YouTube videos for free?</h3></summary>
+                        <p>Yes, Swaram can detect chords from any YouTube video completely free. Just paste the YouTube URL, and the AI extracts the audio and identifies chords, key, and timing automatically. No video download required, no account needed, and there are no daily limits.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <div class="ad-container" data-swaram-ad-layout="in-article" data-swaram-ad-format="fluid" data-swaram-ad-slot="7510548297" style="text-align:center; margin: 2rem auto; max-width: 728px;"></div>
+
+        <!-- Donate section -->
+        <!-- SYNC: donate from templates/partials/donate.html -->
+        <section class="donate-section" id="donate">
+            <div class="container">
+                <h3>Support Swaram</h3>
+                <p>We keep everything completely free. Your support helps us improve the chord finder and add more songs.</p>
+                <div class="donate-options">
+                    <div class="razorpay-donate-btn" id="razorpay-btn-container"></div>
+                    <div class="upi-donate-option">
+                        <p class="upi-label">Or pay directly via UPI (India)</p>
+                        <a href="#" onclick="openUPI(); return false;" class="btn donate-btn donate-btn-secondary">Pay via UPI</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <script>
+        (function () {
+            var container = document.getElementById('razorpay-btn-container');
+            if (!container) return;
+            var loaded = false;
+            function loadRazorpay() {
+                if (loaded) return;
+                loaded = true;
+                var form = document.createElement('form');
+                var s = document.createElement('script');
+                s.src = 'https://checkout.razorpay.com/v1/payment-button.js';
+                s.setAttribute('data-payment_button_id', 'pl_SadQoYekBnNHJC');
+                s.async = true;
+                form.appendChild(s);
+                container.appendChild(form);
+            }
+            if ('IntersectionObserver' in window) {
+                var obs = new IntersectionObserver(function (entries) {
+                    if (entries[0].isIntersecting) { loadRazorpay(); obs.disconnect(); }
+                }, { rootMargin: '300px' });
+                obs.observe(container);
+            } else {
+                loadRazorpay();
+            }
+        })();
+        </script>
+    </main>
+
+    <!-- SYNC: footer from templates/partials/footer.html -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Swaram</h3>
+                    <p>Find Chords for Any Song &mdash; Free AI Chord Finder</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/chord-finder.html">Chord Finder</a></li>
+                        <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                        <li><a href="/chord-progressions.html">Progressions</a></li>
+                        <li><a href="/songs.html">Song Library</a></li>
+                        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@almightyone8205" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swaram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- UPI modal (same as other pages) -->
+    <div id="upi-modal" class="qr-modal-overlay" style="display:none;" onclick="if(event.target===this)closeUPI()">
+        <div class="qr-modal-content">
+            <button class="qr-modal-close" onclick="closeUPI()" aria-label="Close">&times;</button>
+            <h3>Scan to Donate via UPI</h3>
+            <img src="assets/donate-qr.png" alt="UPI QR Code" class="qr-modal-img">
+            <p class="qr-modal-upi-id">UPI ID: <strong>7306025928@upi</strong>
+                <button class="qr-modal-copy" onclick="navigator.clipboard.writeText('7306025928@upi').then(()=>{this.textContent='✓';setTimeout(()=>this.textContent='Copy',1500)})"
+                   >Copy</button>
+            </p>
+            <p class="qr-modal-hint">Open any UPI app on your phone and scan this QR code</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/chord-diagrams.js" defer></script>
+    <script src="js/chord-utils.js" defer></script>
+    <script src="js/chord-finder.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Request chord charts for any song. Tell us which song you want chords for and we'll add it to our free collection. Currently accepting Malayalam Christian devotional song requests.">
+    <meta name="keywords"
+        content="request song chords, song request, free chord charts, request chords, Malayalam Christian song chords">
+    <meta name="author" content="Swaram">
+    <meta name="application-name" content="Swaram">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), camera=(), browsing-topics=(), publickey-credentials-get=()">
+    <link rel="canonical" href="https://ecoliving-tips.github.io/request.html">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Request a Song — Free Chord Charts | Swaram">
+    <meta property="og:description"
+        content="Can't find chords for your song? Request it and we'll create the chord chart for free.">
+    <meta property="og:url" content="https://ecoliving-tips.github.io/request.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Swaram">
+    <meta property="og:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Request a Song — Free Chord Charts | Swaram">
+    <meta name="twitter:description"
+        content="Can't find your favorite song? Request it and we'll create the chord chart for free.">
+    <meta name="twitter:image" content="https://ecoliving-tips.github.io/assets/og-image.png">
+
+    <title>Request a Song | Free Chord Charts - Swaram</title>
+    <link rel="stylesheet" href="css/styles.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="shortcut icon" href="favicon.ico">
+    <link rel="manifest" href="manifest.json">
+    <!-- Google Analytics (GA4) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZHLRN8B07Z"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-ZHLRN8B07Z');
+    </script>
+
+    <meta name="google-adsense-account" content="ca-pub-7438590583270235">
+    <script src="/js/adsense-loader.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header>
+        <div class="container">
+            <div class="header-top">
+                <div class="header-content">
+                    <div class="header-brand"><a href="/" class="site-brand" style="color:inherit;text-decoration:none;">Swaram</a></div>
+                    <p class="tagline">Find Chords for Any Song — Free AI Chord Finder</p>
+                </div>
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+            <nav class="mobile-nav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="/chord-finder.html">Chord Finder</a></li>
+                    <li><a href="/vocal-remover.html">Vocal Remover</a></li>
+                    <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                    <li><a href="/chord-progressions.html">Progressions</a></li>
+                    <li><a href="/songs.html">Song Library</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section class="request-header">
+            <div class="container">
+                <h1>Request a Song</h1>
+                <p>Can't find the chord chart you're looking for? Tell us the song name and we'll work on adding it to
+                    our free collection. We prioritize the most requested songs from our community.</p>
+            </div>
+        </section>
+
+        <section class="request-form-section">
+            <div class="container">
+                <form id="request-form" class="request-form">
+                    <input type="text" name="website" id="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-10000px;opacity:0;pointer-events:none;">
+                    <div class="form-group">
+                        <label for="email">Your Email *</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group">
+                        <label for="song-title">Song Title *</label>
+                        <input type="text" id="song-title" name="song_title" required
+                            placeholder="e.g. Anna Pesaha Thirunalil">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Details (Optional)</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Artist name, YouTube link, or any other details that help us find the correct song..."></textarea>
+                    </div>
+                    <button type="submit" class="btn" id="submit-btn">Submit Request</button>
+                </form>
+
+                <div id="success-message" class="success-message" role="status" aria-live="polite" style="display: none;">
+                    <h3>Request Submitted Successfully!</h3>
+                    <p>Thank you! We've received your song request and will notify you via email once the chord chart is ready.
+                        The most requested songs get added first.</p>
+                    <button id="submit-another-btn" type="button" class="btn">Submit Another Request</button>
+                </div>
+
+                <div id="error-message" class="error-message" role="alert" style="display: none;">
+                    <h3>Something Went Wrong</h3>
+                    <p>We couldn't submit your request. Please check your connection and try again.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="donate-section" id="donate">
+            <div class="container">
+                <h3>Support Swaram</h3>
+                <p>We keep everything completely free. Your support helps us improve the chord finder and add more songs.</p>
+                <div class="donate-options">
+                    <div class="razorpay-donate-btn" id="razorpay-btn-container"></div>
+                    <div class="upi-donate-option">
+                        <p class="upi-label">Or pay directly via UPI (India)</p>
+                        <a href="#" id="upi-pay-link" class="btn donate-btn donate-btn-secondary">Pay via UPI</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>Swaram</h3>
+                    <p>Find Chords for Any Song — Free AI Chord Finder</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="/chord-finder.html">Chord Finder</a></li>
+                        <li><a href="/chord-identifier.html">Chord Identifier (Mic)</a></li>
+                        <li><a href="/chord-progressions.html">Progressions</a></li>
+                        <li><a href="/songs.html">Song Library</a></li>
+                        <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Follow Us</h4>
+                    <ul>
+                        <li><a href="https://www.youtube.com/@almightyone8205" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Swaram. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/request-page.js" defer></script>
+</body>
+
+</html>
